@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.npm/
+.vite/
+.vite-temp/
+.vitest/
+*.tsbuildinfo
+package-lock.json
+/.agents/
+/hand history/
+*.md
