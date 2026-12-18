@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "NodeNext",
+    "types": [],
+    "strict": true,
+    "composite": true,
+    "declaration": true,
+    "verbatimModuleSyntax": true
+  }
+}

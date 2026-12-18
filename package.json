@@ -10,5 +10,8 @@
     "node": "24.24.0",
     "npm": "11.21.3"
   },
-  "packageManager": "npm@11.21.3"
+  "packageManager": "npm@11.21.3",
+  "devDependencies": {
+    "typescript": "7.1.2"
+  }
 }
