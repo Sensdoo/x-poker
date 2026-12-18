@@ -2,6 +2,9 @@
   "name": "@x-poker/root",
   "private": true,
   "type": "module",
+  "scripts": {
+    "build": "tsc -b"
+  },
   "workspaces": [
     "apps/*",
     "packages/*"
