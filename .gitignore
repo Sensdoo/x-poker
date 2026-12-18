@@ -1,0 +1,37 @@
+# Local skills and private hand histories
+/.agents/
+/hand history/
+
+# npm workspaces
+node_modules/
+.npm/
+*.log
+
+# TypeScript, Vite and tests
+dist/
+build/
+*.tsbuildinfo
+.vite/
+.vite-temp/
+.cache/
+.eslintcache
+coverage/
+.vitest/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local PostgreSQL data and backups
+/pgdata/
+/postgres-data/
+*.dump
+*.sql.gz
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
