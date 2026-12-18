@@ -1,0 +1,9 @@
+{
+  "name": "@x-poker/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@x-poker/contracts": "0.0.0"
+  }
+}
