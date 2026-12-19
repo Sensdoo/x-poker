@@ -41,6 +41,8 @@ npm pkg get dependencies -w @x-poker/web
 
 После `npm ci` выполните `npm run lint` из корня. ESLint проверяет исходники клиента, сервера и контрактов. Ошибки и предупреждения дают ненулевой код выхода. Для импортов типов используйте `import type`. [Соглашения по именованию и импортам](doc/conventions/README.md#typescript).
 
+Для проверки архитектуры клиента запустите `npm run lint:fsd` из корня. Steiger проверяет только `apps/web/src`. [Правила импортов FSD](doc/conventions/README.md#границы-fsd).
+
 ## Форматирование
 
 Из корня запустите `npm run format:check` для проверки без записи или `npm run format` для исправления файлов. Обе команды обрабатывают TypeScript, JavaScript и JSON в корне, apps/ и packages/. [Соглашения и исключения](doc/conventions/README.md#форматирование).
