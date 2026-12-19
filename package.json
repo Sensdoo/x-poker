@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "tsc -b",
+    "typecheck": "tsc -b packages/contracts && tsc -p apps/api --noEmit && tsc -p apps/web --noEmit",
     "lint": "eslint apps packages --max-warnings 0",
     "format": "prettier --write \"{*,apps/**/*,packages/**/*}.{ts,tsx,mts,cts,js,jsx,mjs,cjs,json}\"",
     "format:check": "prettier --check \"{*,apps/**/*,packages/**/*}.{ts,tsx,mts,cts,js,jsx,mjs,cjs,json}\""
