@@ -3,12 +3,17 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "prepare": "husky",
     "build": "tsc -b",
     "typecheck": "tsc -b packages/contracts && tsc -p apps/api --noEmit && tsc -p apps/web --noEmit",
     "lint": "eslint apps packages --max-warnings 0",
     "lint:fsd": "steiger apps/web/src",
     "format": "prettier --write \"{*,apps/**/*,packages/**/*}.{ts,tsx,mts,cts,js,jsx,mjs,cjs,json}\"",
     "format:check": "prettier --check \"{*,apps/**/*,packages/**/*}.{ts,tsx,mts,cts,js,jsx,mjs,cjs,json}\""
+  },
+  "lint-staged": {
+    "{apps,packages}/*/src/**/*.{ts,tsx,mts,cts}": "eslint --fix --max-warnings 0 --no-warn-ignored",
+    "{*,apps/**/*,packages/**/*}.{ts,tsx,mts,cts,js,jsx,mjs,cjs,json}": "prettier --write --ignore-unknown"
   },
   "workspaces": [
     "apps/*",
@@ -23,6 +28,8 @@
     "@eslint/js": "10.0.1",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.7.0",
     "prettier": "3.10.3",
     "steiger": "0.11.0",
     "typescript": "6.0.3",
