@@ -1,1 +1,6 @@
+if [ "$(git symbolic-ref --quiet HEAD)" = "refs/heads/main" ]; then
+  echo "Коммит в main запрещён. Создайте ветку (git switch -c feature/my-change), сделайте коммит и откройте PR в main." >&2
+  exit 1
+fi
+
 lint-staged --concurrent false
